@@ -324,14 +324,14 @@ const Index: React.FC<{ on: boolean }> = ({ on }) => {
                   </span>
                   <span className="min-w-0">
                     <span
-                      className="block font-geo text-[3.1rem] font-light lowercase leading-[1.02] tracking-[0.01em] transition-[color,transform] duration-700 ease-haus group-hover:translate-x-3 sm:text-[4.6rem] lg:text-[6.4vw]"
+                      className="block font-geo text-[3.1rem] font-light lowercase leading-[1.08] tracking-[0.01em] transition-[color,transform] duration-700 ease-haus group-hover:translate-x-3 sm:text-[4.6rem] lg:text-[6.4vw]"
                       style={{ color: dim ? "rgba(59,55,52,0.22)" : INK }}
                     >
                       {t(`section.${r.key}` as Key)}
                     </span>
                     {/* phones: what is inside, always under the name; wide screens: only for the one pointed at */}
                     <span
-                      className={`${SMALL} -mt-1 mb-3 block transition-opacity duration-500 lg:mb-0 lg:mt-1 ${hover === r ? "lg:opacity-100" : "lg:opacity-0"}`}
+                      className={`${SMALL} mb-4 mt-2 block transition-opacity duration-500 lg:mb-0 lg:mt-3 ${hover === r ? "lg:opacity-100" : "lg:opacity-0"}`}
                       style={{ color: QUIET }}
                     >
                       {t(`section.${r.key}.caption` as Key)}
